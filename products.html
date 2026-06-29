@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Marcas de Café Santander</title>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="wrapper container">
+        <div class="logo">
+          <a href="index.html">CAFÉ SANTANDER</a>
+        </div>
+        <ul class="nav-list">
+          <div class="top">
+            <label for="" class="btn close-btn"><i class="fas fa-times"></i></label>
+          </div>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="products.html">Marcas</a></li>
+          <li><a href="products.html">Provincias</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+          <li class="icons">
+            <span>
+              <a href="cart.html"><img src="./images/shoppingBag.svg" alt="Carrito" /></a>
+              <small class="count d-flex">0</small>
+            </span>
+          </li>
+        </ul>
+        <label for="" class="btn open-btn"><i class="fas fa-bars"></i></label>
+      </div>
+    </nav>
+
+    <section class="section products">
+      <div class="products-layout container">
+        <div class="col-1-of-4">
+          <div>
+            <div class="block-title">
+              <h3>Provincias</h3>
+            </div>
+            <ul class="block-content">
+              <li><label><span>García Rovira</span><small>(1)</small></label></li>
+              <li><label><span>Comunera</span><small>(1)</small></label></li>
+              <li><label><span>Vélez</span><small>(1)</small></label></li>
+              <li><label><span>Soto Norte</span><small>(1)</small></label></li>
+              <li><label><span>Mértica</span><small>(1)</small></label></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="block-title">
+              <h3>Proceso</h3>
+            </div>
+            <ul class="block-content">
+              <li><label><span>Lavado</span><small>(3)</small></label></li>
+              <li><label><span>Honey</span><small>(1)</small></label></li>
+              <li><label><span>Natural</span><small>(1)</small></label></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-3-of-4">
+          <form action="">
+            <div class="item">
+              <label for="sort-by">Ordenar por</label>
+              <select name="sort-by" id="sort-by">
+                <option value="title" selected="selected">Nombre</option>
+                <option value="number">Precio</option>
+              </select>
+            </div>
+            <div class="item">
+              <label for="order-by">Dirección</label>
+              <select name="order-by" id="order-by">
+                <option value="ASC" selected="selected">Ascendente</option>
+                <option value="DESC">Descendente</option>
+              </select>
+            </div>
+            <a href="#">Aplicar</a>
+          </form>
+
+          <div class="product-layout">
+            <div class="product">
+              <div class="img-container">
+                <img src="./images/la_cima.png" alt="La Cima" />
+                <div class="addCart"><i class="fas fa-shopping-cart"></i></div>
+              </div>
+              <div class="bottom">
+                <a href="productDetails.html?product=la-cima">La Cima</a>
+                <p class="origin-badge">García Rovira</p>
+                <div class="price"><span>$24.000</span></div>
+                <a class="detail-link" href="productDetails.html?product=la-cima">Ver ficha técnica</a>
+              </div>
+            </div>
+
+            <div class="product">
+              <div class="img-container">
+                <img src="./images/cascada_del_guane.png" alt="Cascada del Guane" />
+                <div class="addCart"><i class="fas fa-shopping-cart"></i></div>
+              </div>
+              <div class="bottom">
+                <a href="productDetails.html?product=cascada-del-guane">Cascada del Guane</a>
+                <p class="origin-badge">Comunera</p>
+                <div class="price"><span>$28.000</span></div>
+                <a class="detail-link" href="productDetails.html?product=cascada-del-guane">Ver ficha técnica</a>
+              </div>
+            </div>
+
+            <div class="product">
+              <div class="img-container">
+                <img src="./images/finca_el_roble.png" alt="Finca El Roble" />
+                <div class="addCart"><i class="fas fa-shopping-cart"></i></div>
+              </div>
+              <div class="bottom">
+                <a href="productDetails.html?product=finca-el-roble">Finca El Roble</a>
+                <p class="origin-badge">Vélez</p>
+                <div class="price"><span>$26.000</span></div>
+                <a class="detail-link" href="productDetails.html?product=finca-el-roble">Ver ficha técnica</a>
+              </div>
+            </div>
+
+            <div class="product">
+              <div class="img-container">
+                <img src="./images/martinez.png" alt="Casa Martínez" />
+                <div class="addCart"><i class="fas fa-shopping-cart"></i></div>
+              </div>
+              <div class="bottom">
+                <a href="productDetails.html?product=casa-martinez">Casa Martínez</a>
+                <p class="origin-badge">Pinchote</p>
+                <div class="price"><span>$22.000</span></div>
+                <a class="detail-link" href="productDetails.html?product=casa-martinez">Ver ficha técnica</a>
+              </div>
+            </div>
+
+            <div class="product">
+              <div class="img-container">
+                <img src="./images/cumbre_andina.png" alt="Cumbre Andina" />
+                <div class="addCart"><i class="fas fa-shopping-cart"></i></div>
+              </div>
+              <div class="bottom">
+                <a href="productDetails.html?product=cumbre-andina">Cumbre Andina</a>
+                <p class="origin-badge">Mértica</p>
+                <div class="price"><span>$30.000</span></div>
+                <a class="detail-link" href="productDetails.html?product=cumbre-andina">Ver ficha técnica</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer" class="section footer">
+      <div class="container">
+        <div class="footer-container">
+          <div class="footer-center">
+            <h3>EXPLORA</h3>
+            <a href="products.html">Marcas</a>
+            <a href="products.html">Provincias</a>
+            <a href="contact.html">Contacto</a>
+          </div>
+          <div class="footer-center">
+            <h3>INFORMACIÓN</h3>
+            <a href="contact.html">Nosotros</a>
+            <a href="#">Política de envíos</a>
+            <a href="#">Términos y condiciones</a>
+          </div>
+          <div class="footer-center">
+            <h3>CONTACTO</h3>
+            <div><span><i class="fas fa-map-marker-alt"></i></span>Bucaramanga, Santander</div>
+            <div><span><i class="far fa-envelope"></i></span>cafesantander@gmail.com</div>
+            <div><span><i class="fas fa-phone"></i></span>300 123 4567</div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/index.js"></script>
+  </body>
+</html>
