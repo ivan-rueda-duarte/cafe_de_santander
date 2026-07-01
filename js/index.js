@@ -13,7 +13,7 @@ const productData = {
     thumbnails: ["./images/cascada_del_guane.png", "./images/finca_el_roble.png", "./images/martinez.png", "./images/cumbre_andina.png"],
     techSheet: [
       { label: "Historia de la marca", value: "Nace de una familia de productores que transforma el café en una expresión de identidad y territorio." },
-      { label: "Origen", value: "Vereda La Cumbre, García Rovira, Santander." },
+      { label: "Origen", value: "Vereda La Cumbre, Málaga, Santander." },
       { label: "Altura del cultivo", value: "1.700 a 1.900 msnm." },
       { label: "Proceso de lavado", value: "Lavado tradicional con fermentación controlada para resaltar claridad y dulzor." },
       { label: "Notas y sabores", value: "Cítricos, miel de panela, caramelo y flor blanca." },
@@ -32,7 +32,7 @@ const productData = {
     thumbnails: ["./images/la_cima.png", "./images/finca_el_roble.png", "./images/martinez.png", "./images/cumbre_andina.png"],
     techSheet: [
       { label: "Historia de la marca", value: "Surge de pequeños productores que trabajan el café con enfoque ambiental y comunitario." },
-      { label: "Origen", value: "Zona de montaña de la provincia Comunera, Santander." },
+      { label: "Origen", value: "Socorro, Santander." },
       { label: "Altura del cultivo", value: "1.500 a 1.800 msnm." },
       { label: "Proceso", value: "Honey con fermentación controlada para intensificar dulzor y complejidad." },
       { label: "Notas y sabores", value: "Frutos rojos, panela, cacao y flor de café." },
@@ -62,7 +62,7 @@ const productData = {
   },
   "casa-martinez": {
     name: "Casa Martínez",
-    province: "Pinchote",
+    province: "Guanentá",
     price: "$22.000",
     weight: "250g",
     image: "./images/martinez.png",
@@ -81,15 +81,15 @@ const productData = {
   },
   "cumbre-andina": {
     name: "Cumbre Andina",
-    province: "Mértica",
+    province: "Soto Norte",
     price: "$30.000",
     weight: "250g",
     image: "./images/cumbre_andina.png",
     description: "Un café de gran cuerpo y final largo, con un perfil complejo de especias, frutos secos y cacao intenso.",
     thumbnails: ["./images/la_cima.png", "./images/cascada_del_guane.png", "./images/finca_el_roble.png", "./images/martinez.png"],
     techSheet: [
-      { label: "Historia de la marca", value: "Representa la unión de productores de Mértica que promocionan su café con identidad propia." },
-      { label: "Origen", value: "Mértica, Santander." },
+      { label: "Historia de la marca", value: "Representa la unión de productores de Matanza y sus alrededores" },
+      { label: "Origen", value: "Matanza, Santander." },
       { label: "Altura del cultivo", value: "1.650 a 1.900 msnm." },
       { label: "Proceso", value: "Lavado y fermentación lenta para desarrollar profundidad y equilibrio." },
       { label: "Notas y sabores", value: "Canela, nuez, cacao y frutas secas." },
