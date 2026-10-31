@@ -1,240 +1,259 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="./images/cart.png" type="image/x-icon" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" />
-    <link rel="stylesheet" href="./styles.css" />
-    <title>De Santander | Marcas de origen</title>
-  </head>
-  <body>
-    <nav class="nav">
-      <div class="wrapper container">
-        <div class="logo">
-          <a href="index.html">De Santander</a>
-        </div>
-        <ul class="nav-list">
-          <div class="top">
-            <label for="" class="btn close-btn"><i class="fas fa-times"></i></label>
-          </div>
-          <li><a href="index.html">Inicio</a></li>
-          <li><a href="products.html">Marcas</a></li>
-          <li><a href="products.html">Provincias</a></li>
-          <li><a href="contact.html">Contacto</a></li>
-          <li class="icons">
-            <span>
-              <a href="cart.html"><img src="./images/shoppingBag.svg" alt="Carrito" /></a>
-              <small class="count d-flex">0</small>
-            </span>
-          </li>
-        </ul>
-        <label for="" class="btn open-btn"><i class="fas fa-bars"></i></label>
-      </div>
-    </nav>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>De Santander · Café de origen</title>
+  <meta name="description" content="De Santander: cafés de especialidad de las provincias de Santander, Colombia. Explora perfiles de taza por región de origen y compra en línea." />
+  <meta name="theme-color" content="#1f3b2d" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Ir al catálogo</a>
 
-    <div class="hero coffee-hero">
-      <div class="left">
-        <span>Especiales de origen</span>
-        <h1>Café de Santander con historia, sabor y trazabilidad</h1>
-        <small>Explora cinco marcas premium clasificadas por provincia y con ficha técnica completa.</small>
-        <a href="products.html">Explorar marcas</a>
-      </div>
-      <div class="right">
-        <img src="./images/hero.png" alt="Café de Santander" />
-      </div>
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#inicio" class="logo" aria-label="De Santander, inicio">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(30 16 16)" />
+          <path d="M11 6c6 5 4 15 10 20" />
+        </svg>
+        <span class="logo__text">De Santander<small>Café de origen</small></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Principal">
+        <a href="#catalogo">Cafés</a>
+        <a href="#origenes">Orígenes</a>
+        <a href="#historia">Historia</a>
+      </nav>
+
+      <button id="cartBtn" class="cart-btn" type="button" aria-label="Abrir carrito" aria-controls="cartDrawer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z" /><path d="M9 7a3 3 0 0 1 6 0" /></svg>
+        <span class="cart-btn__label">Carrito</span>
+        <span id="cartCount" class="cart-count">0</span>
+      </button>
     </div>
+  </header>
 
-    <section class="section promotion">
-      <div class="title">
-        <h2>Explora por provincia</h2>
-        <span>El origen de cada café define su perfil sensorial.</span>
-      </div>
-
-      <div class="promotion-layout container">
-        <div class="promotion-item">
-          <a href="productDetails.html?product=la-cima" class="promotion-img-link">
-            <img src="./images/la_cima.png" alt="Provincia García Rovira" />
-          </a>
-          <div class="promotion-content">
-            <h3>GARCÍA ROVIRA</h3>
-            <a href="productDetails.html?product=la-cima">Ver café</a>
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Café de especialidad · Santander, Colombia</p>
+          <h1 class="hero__title">El café que crece entre <em>cañones y montañas</em> de Santander</h1>
+          <p class="hero__lead">
+            Seleccionamos cafés de familias productoras de las provincias santandereanas y te contamos de dónde viene cada taza:
+            municipio, altura, variedad y proceso.
+          </p>
+          <div class="hero__actions">
+            <a href="#catalogo" class="btn btn--primary">Comprar café</a>
+            <a href="#historia" class="btn btn--ghost">Conoce nuestra historia</a>
           </div>
+          <dl class="hero__stats">
+            <div><dt>Orígenes</dt><dd data-stat="origins">–</dd></div>
+            <div><dt>Altura</dt><dd data-stat="altitude">–</dd></div>
+            <div><dt>Puntaje de cata</dt><dd data-stat="cupping">–</dd></div>
+          </dl>
         </div>
 
-        <div class="promotion-item">
-          <a href="productDetails.html?product=cascada-del-guane" class="promotion-img-link">
-            <img src="./images/cascada_del_guane.png" alt="Provincia Comunera" />
-          </a>
-          <div class="promotion-content">
-            <h3>COMUNERA</h3>
-            <a href="productDetails.html?product=cascada-del-guane">Ver café</a>
-          </div>
-        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <svg class="hero__landscape" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f3d9b5" />
+                <stop offset="1" stop-color="#f7ece0" />
+              </linearGradient>
+              <pattern id="rows" width="22" height="14" patternUnits="userSpaceOnUse">
+                <circle cx="6" cy="7" r="4" fill="#2f5d46" opacity=".55" />
+                <circle cx="17" cy="7" r="3" fill="#2f5d46" opacity=".35" />
+              </pattern>
+            </defs>
+            <rect width="600" height="520" fill="url(#sky)" />
+            <circle cx="430" cy="150" r="62" fill="#e9a65f" opacity=".85" />
+            <path d="M0 300 L90 210 L170 270 L260 170 L360 260 L450 190 L600 290 V520 H0Z" fill="#9db59f" />
+            <path d="M0 350 L110 270 L210 330 L320 250 L420 320 L520 270 L600 320 V520 H0Z" fill="#5f8a6c" />
+            <path d="M0 400 Q150 330 300 380 T600 370 V520 H0Z" fill="#2f5d46" />
+            <path d="M0 400 Q150 330 300 380 T600 370 V520 H0Z" fill="url(#rows)" />
+            <path d="M0 455 Q200 410 380 450 T600 440 V520 H0Z" fill="#b4532a" />
+          </svg>
 
-        <div class="promotion-item">
-          <a href="productDetails.html?product=finca-el-roble" class="promotion-img-link">
-            <img src="./images/finca_el_roble.png" alt="Provincia Vélez" />
-          </a>
-          <div class="promotion-content">
-            <h3>VÉLEZ</h3>
-            <a href="productDetails.html?product=finca-el-roble">Ver café</a>
-          </div>
-        </div>
-
-        <div class="promotion-item">
-          <a href="productDetails.html?product=casa-martinez" class="promotion-img-link">
-            <img src="./images/martinez.png" alt="Provincia Pinchote" />
-          </a>
-          <div class="promotion-content">
-            <h3>PINCHOTE</h3>
-            <a href="productDetails.html?product=casa-martinez">Ver café</a>
-          </div>
-        </div>
-
-        <div class="promotion-item">
-          <a href="productDetails.html?product=cumbre-andina" class="promotion-img-link">
-            <img src="./images/cumbre_andina.png" alt="Provincia Soto Norte" />
-          </a>
-          <div class="promotion-content">
-            <h3>SOTO NORTE</h3>
-            <a href="productDetails.html?product=cumbre-andina">Ver café</a>
-          </div>
+          <article class="featured glass" id="featuredCard">
+            <p class="featured__label">Mejor puntuado</p>
+            <h2 class="featured__name" data-featured="name">–</h2>
+            <p class="featured__meta" data-featured="meta"></p>
+            <div class="featured__footer">
+              <span class="score" data-featured="score"></span>
+              <button type="button" class="btn btn--small btn--primary" data-featured="cta">Ver ficha</button>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section products">
-      <div class="title">
-        <h2>Marcas destacadas</h2>
-        <span>Hoy contamos con cinco marcas, y la colección seguirá creciendo.</span>
-      </div>
-
-      <div class="product-layout">
-        <div class="product">
-          <div class="img-container">
-            <a href="productDetails.html?product=la-cima">
-              <img src="./images/la_cima.png" alt="Café La Cima" />
-            </a>
-            <div class="addCart"><i class="fas fa-shopping-cart"></i></div>
-          </div>
-          <div class="bottom">
-            <a href="productDetails.html?product=la-cima">La Cima</a>
-            <p class="origin-badge">García Rovira</p>
-            <div class="price"><span>$24.000</span></div>
-            <a class="detail-link" href="productDetails.html?product=la-cima">Ver ficha técnica</a>
-          </div>
-        </div>
-
-        <div class="product">
-          <div class="img-container">
-            <a href="productDetails.html?product=cascada-del-guane">
-              <img src="./images/cascada_del_guane.png" alt="Café Cascada del Guane" />
-            </a>
-            <div class="addCart"><i class="fas fa-shopping-cart"></i></div>
-          </div>
-          <div class="bottom">
-            <a href="productDetails.html?product=cascada-del-guane">Cascada del Guane</a>
-            <p class="origin-badge">Comunera</p>
-            <div class="price"><span>$28.000</span></div>
-            <a class="detail-link" href="productDetails.html?product=cascada-del-guane">Ver ficha técnica</a>
-          </div>
-        </div>
-
-        <div class="product">
-          <div class="img-container">
-            <a href="productDetails.html?product=finca-el-roble">
-              <img src="./images/finca_el_roble.png" alt="Café Finca El Roble" />
-            </a>
-            <div class="addCart"><i class="fas fa-shopping-cart"></i></div>
-          </div>
-          <div class="bottom">
-            <a href="productDetails.html?product=finca-el-roble">Finca El Roble</a>
-            <p class="origin-badge">Vélez</p>
-            <div class="price"><span>$26.000</span></div>
-            <a class="detail-link" href="productDetails.html?product=finca-el-roble">Ver ficha técnica</a>
-          </div>
-        </div>
-
-        <div class="product">
-          <div class="img-container">
-            <a href="productDetails.html?product=casa-martinez">
-              <img src="./images/martinez.png" alt="Café Casa Martínez" />
-            </a>
-            <div class="addCart"><i class="fas fa-shopping-cart"></i></div>
-          </div>
-          <div class="bottom">
-            <a href="productDetails.html?product=casa-martinez">Casa Martínez</a>
-            <p class="origin-badge">Pinchote</p>
-            <div class="price"><span>$22.000</span></div>
-            <a class="detail-link" href="productDetails.html?product=casa-martinez">Ver ficha técnica</a>
-          </div>
-        </div>
-
-        <div class="product">
-          <div class="img-container">
-            <a href="productDetails.html?product=cumbre-andina">
-              <img src="./images/cumbre_andina.png" alt="Café Cumbre Andina" />
-            </a>
-            <div class="addCart"><i class="fas fa-shopping-cart"></i></div>
-          </div>
-          <div class="bottom">
-            <a href="productDetails.html?product=cumbre-andina">Cumbre Andina</a>
-            <p class="origin-badge">Soto Norte</p>
-            <div class="price"><span>$30.000</span></div>
-            <a class="detail-link" href="productDetails.html?product=cumbre-andina">Ver ficha técnica</a>
-          </div>
-        </div>
+    <!-- Propuesta de valor -->
+    <section class="values" aria-label="Por qué De Santander">
+      <div class="container values__grid">
+        <article class="value">
+          <span class="value__icon" aria-hidden="true">⛰️</span>
+          <h3>Origen trazable</h3>
+          <p>Cada café indica su provincia, municipio y altura de cultivo.</p>
+        </article>
+        <article class="value">
+          <span class="value__icon" aria-hidden="true">🤝</span>
+          <h3>Familias productoras</h3>
+          <p>Trabajamos con fincas santandereanas con años de tradición cafetera.</p>
+        </article>
+        <article class="value">
+          <span class="value__icon" aria-hidden="true">🔥</span>
+          <h3>Tueste a la medida</h3>
+          <p>Cada lote tiene el nivel de tueste que mejor muestra su perfil.</p>
+        </article>
+        <article class="value">
+          <span class="value__icon" aria-hidden="true">☕</span>
+          <h3>Ficha de cata</h3>
+          <p>Notas de sabor, variedad, proceso y puntaje de cada café.</p>
+        </article>
       </div>
     </section>
 
-    <section class="section features">
-      <div class="title">
-        <h2>Por qué elegir De Santander</h2>
-        <span>Información clara, trazabilidad y un perfil de taza único.</span>
-      </div>
-      <div class="feature-grid container">
-        <div class="feature-card">
-          <h3>Origen real</h3>
-          <p>Clasificamos cada marca por provincia para que el comprador identifique la procedencia.</p>
-        </div>
-        <div class="feature-card">
-          <h3>Ficha técnica</h3>
-          <p>Historia, altura, proceso de lavado, notas, variedad y tostión en un solo lugar.</p>
-        </div>
-        <div class="feature-card">
-          <h3>Escala para crecer</h3>
-          <p>La estructura ya está lista para agregar más marcas sin cambiar el modelo.</p>
-        </div>
-      </div>
-    </section>
-
-    <footer id="footer" class="section footer">
+    <!-- Catálogo -->
+    <section class="catalog" id="catalogo">
       <div class="container">
-        <div class="footer-container">
-          <div class="footer-center">
-            <h3>EXPLORA</h3>
-            <a href="products.html">Marcas</a>
-            <a href="products.html">Provincias</a>
-            <a href="contact.html">Contacto</a>
+        <header class="section-head">
+          <p class="eyebrow">Nuestros cafés</p>
+          <h2 class="section-title">Explora por región de origen</h2>
+          <p class="section-lead">Cada provincia de Santander tiene su propio perfil de taza. Elige una región para descubrirla.</p>
+        </header>
+
+        <div id="provinceSummary" class="province-summary" aria-label="Resumen por provincia"></div>
+
+        <div class="toolbar" id="origenes">
+          <div class="region-filters" role="group" aria-label="Filtrar por provincia">
+            <button id="showAllBtn" class="chip active" type="button" aria-pressed="true">
+              Todas <span class="chip__count" data-count="all"></span>
+            </button>
+            <div id="regionFilters" class="region-filters__list"></div>
           </div>
-          <div class="footer-center">
-            <h3>INFORMACIÓN</h3>
-            <a href="contact.html">Nosotros</a>
-            <a href="#">Política de envíos</a>
-            <a href="#">Términos y condiciones</a>
-          </div>
-          <div class="footer-center">
-            <h3>CONTACTO</h3>
-            <div><span><i class="fas fa-map-marker-alt"></i></span>Bucaramanga, Santander</div>
-            <div><span><i class="far fa-envelope"></i></span>cafesantander@gmail.com</div>
-            <div><span><i class="fas fa-phone"></i></span>300 123 4567</div>
+
+          <div class="toolbar__selects">
+            <label class="sort">
+              <span>Marca</span>
+              <select id="marcaSelect"></select>
+            </label>
+
+            <label class="sort">
+              <span>Ordenar por</span>
+              <select id="sortSelect">
+                <option value="featured">Destacados</option>
+                <option value="cupping">Puntaje de cata</option>
+                <option value="price-asc">Precio: menor a mayor</option>
+                <option value="price-desc">Precio: mayor a menor</option>
+                <option value="altitude">Altura</option>
+              </select>
+            </label>
           </div>
         </div>
+
+        <p id="resultsCount" class="results-count" aria-live="polite"></p>
+        <div id="brandsContainer" class="products-grid"></div>
       </div>
+    </section>
+
+    <!-- Historia -->
+    <section class="story" id="historia">
+      <div class="container story__grid">
+        <div class="story__copy">
+          <p class="eyebrow eyebrow--light">Nuestra historia</p>
+          <h2 class="section-title">Santander en cada taza</h2>
+          <p>
+            Los Santanderes fueron de las primeras regiones cafeteras de Colombia. Entre el cañón del Chicamocha, los pueblos de
+            piedra y las montañas de la cordillera Oriental, generaciones de familias han cultivado café a la sombra y lo han
+            beneficiado con paciencia.
+          </p>
+          <p>
+            <strong>De Santander</strong> nace para llevar esos cafés a tu mesa con su origen a la vista: sabes de qué provincia viene,
+            a qué altura creció y qué notas vas a encontrar.
+          </p>
+          <a href="#catalogo" class="btn btn--light">Elige tu café</a>
+        </div>
+
+        <ol class="process">
+          <li class="process__step">
+            <span class="process__num">01</span>
+            <div><h3>Cosecha</h3><p>Recolección manual, grano a grano, en el punto justo de maduración.</p></div>
+          </li>
+          <li class="process__step">
+            <span class="process__num">02</span>
+            <div><h3>Beneficio</h3><p>Despulpado, fermentación y lavado para resaltar la limpieza en taza.</p></div>
+          </li>
+          <li class="process__step">
+            <span class="process__num">03</span>
+            <div><h3>Secado</h3><p>Secado lento al sol de la montaña santandereana.</p></div>
+          </li>
+          <li class="process__step">
+            <span class="process__num">04</span>
+            <div><h3>Tueste</h3><p>Tueste por lotes según el perfil de cada origen.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Llamada a la acción -->
+    <section class="cta-band">
+      <div class="container cta-band__inner">
+        <div>
+          <h2>Lleva Santander a tu mesa</h2>
+          <p>Encuentra el origen que va con tu forma de tomar café.</p>
+        </div>
+        <a href="#catalogo" class="btn btn--primary btn--large">Ver todos los cafés</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="logo__text logo__text--footer">De Santander<small>Café de origen</small></p>
+        <p class="site-footer__note">Cafés de especialidad de las provincias de Santander, Colombia.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Pie de página">
+        <a href="#catalogo">Cafés</a>
+        <a href="#origenes">Orígenes</a>
+        <a href="#historia">Historia</a>
+      </nav>
+      <p class="site-footer__copy">© <span id="year"></span> De Santander</p>
+    </div>
+  </footer>
+
+  <!-- Modal de detalle -->
+  <div id="brandModal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="closeModal" class="close-btn" type="button" aria-label="Cerrar">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Carrito -->
+  <div id="cartOverlay" class="drawer-overlay" hidden></div>
+  <aside id="cartDrawer" class="drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <header class="drawer__head">
+      <h2>Tu carrito</h2>
+      <button id="closeCart" class="close-btn close-btn--static" type="button" aria-label="Cerrar carrito">&times;</button>
+    </header>
+    <ul id="cartItems" class="drawer__items"></ul>
+    <footer class="drawer__foot">
+      <div class="drawer__total"><span>Total</span><strong id="cartTotal">$0</strong></div>
+      <button id="checkoutBtn" class="btn btn--primary btn--block" type="button">Finalizar compra</button>
     </footer>
+  </aside>
 
-    <script src="./js/index.js"></script>
-  </body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
 </html>
-

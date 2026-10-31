@@ -1,0 +1,57 @@
+[
+    {
+        "brand": "Café San Alberto",
+        "history": "Café San Alberto is a family-owned coffee brand that has been producing high-quality coffee since 1978 in the Quindío region of Colombia.",
+        "origin": "Quindío, Santander",
+        "cultivation_height": "1200-1800 meters",
+        "washing_process": "Wet process",
+        "tasting_notes": "Chocolate, caramel, and fruity notes",
+        "variety": "Arabica",
+        "rating": 4.8,
+        "roasting_details": "Medium roast"
+    },
+    {
+        "brand": "Café La Palma y El Tucán",
+        "history": "Founded in 2004, this brand focuses on sustainable farming practices and high-quality coffee production.",
+        "origin": "Cundinamarca, Santander",
+        "cultivation_height": "1500-2000 meters",
+        "washing_process": "Honey process",
+        "tasting_notes": "Floral, citrus, and sweet notes",
+        "variety": "Castillo, Caturra",
+        "rating": 4.7,
+        "roasting_details": "Light roast"
+    },
+    {
+        "brand": "Café El Tesoro",
+        "history": "El Tesoro has been dedicated to producing premium coffee since 1992, emphasizing quality and sustainability.",
+        "origin": "Santander",
+        "cultivation_height": "1300-1600 meters",
+        "washing_process": "Fully washed",
+        "tasting_notes": "Nutty, chocolatey, and smooth",
+        "variety": "Bourbon, Typica",
+        "rating": 4.6,
+        "roasting_details": "Medium-dark roast"
+    },
+    {
+        "brand": "Café La Montaña",
+        "history": "La Montaña is known for its unique flavor profiles and commitment to organic farming.",
+        "origin": "Bucaramanga, Santander",
+        "cultivation_height": "1000-1500 meters",
+        "washing_process": "Wet process",
+        "tasting_notes": "Fruity, sweet, and vibrant",
+        "variety": "Arabica",
+        "rating": 4.5,
+        "roasting_details": "Medium roast"
+    },
+    {
+        "brand": "Café Santa Rosa",
+        "history": "Santa Rosa has been a staple in the local coffee community, known for its rich flavors and community support.",
+        "origin": "Santander",
+        "cultivation_height": "1200-1700 meters",
+        "washing_process": "Semi-washed",
+        "tasting_notes": "Spicy, earthy, and rich",
+        "variety": "Caturra, Castillo",
+        "rating": 4.4,
+        "roasting_details": "Dark roast"
+    }
+]
